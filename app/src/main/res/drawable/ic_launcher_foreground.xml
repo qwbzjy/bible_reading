@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 金色书页外沿（右下错位，营造厚度） -->
+    <path
+        android:fillColor="#D9B46A"
+        android:pathData="M35,29 h40 a4,4 0 0 1 4,4 v46 a4,4 0 0 1 -4,4 h-40 z" />
+    <!-- 米白封面 -->
+    <path
+        android:fillColor="#F7F0E1"
+        android:pathData="M33,25 h40 a4,4 0 0 1 4,4 v46 a4,4 0 0 1 -4,4 h-40 a2,2 0 0 1 -2,-2 v-50 a2,2 0 0 1 2,-2 z" />
+    <!-- 书脊金线 -->
+    <path
+        android:fillColor="#D9B46A"
+        android:pathData="M37,25 h2 v54 h-2 z" />
+    <!-- 十字架（松绿，与背景呼应） -->
+    <path
+        android:fillColor="#2F5D50"
+        android:pathData="M53,36 h4 v9 h8 v4 h-8 v17 h-4 v-17 h-8 v-4 h8 z" />
+    <!-- 底部书签丝带 -->
+    <path
+        android:fillColor="#D9B46A"
+        android:pathData="M64,80 h6 v10 l-3,-3 l-3,3 z" />
+</vector>

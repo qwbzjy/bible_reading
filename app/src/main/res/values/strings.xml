@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">每日读经</string>
+    <string name="tab_read">读经</string>
+    <string name="tab_notes">笔记</string>
+    <string name="tab_review">回顾</string>
+    <string name="tab_settings">设置</string>
+</resources>
