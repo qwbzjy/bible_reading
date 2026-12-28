@@ -53,6 +53,10 @@ app/src/main/java/com/wenbo/biblereading/
     └── feature/read|notes|review|settings
 ```
 
+## 下载
+
+GitHub Releases：<https://github.com/qwbzjy/bible_reading/releases>（`bible-reading-v1.0.0.apk`，Android 8.0+）
+
 ## 构建与安装
 
 ```bash
